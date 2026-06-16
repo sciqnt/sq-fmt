@@ -1,0 +1,7 @@
+# Component manifest — machine-readable identity (role lives HERE, not in the name).
+name: sciqnt-fmt
+import: sq_fmt
+repo: sciqnt/sq-fmt
+role: format-leaf
+published_from: sciqnt/sciqnt   # virtual-monorepo source of truth (transition)
+license: MIT
