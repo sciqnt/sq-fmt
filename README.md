@@ -19,3 +19,5 @@ pip install sciqnt-fmt
 Inherits the org's reusable workflows (CI, principle-review, @claude, issue-triage)
 from [`sciqnt/sq-constitution`](https://github.com/sciqnt/sq-constitution). Licensed
 MIT; contributions are DCO sign-off, never a CLA.
+
+<!-- org-secret gate probe: confirming inherited principle-review runs here -->
