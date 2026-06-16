@@ -23,3 +23,5 @@ MIT; contributions are DCO sign-off, never a CLA.
 <!-- org-secret gate probe: confirming inherited principle-review runs here -->
 
 <!-- retrigger after caller perms fix -->
+
+<!-- final confirm: full gate flow after fixes -->
