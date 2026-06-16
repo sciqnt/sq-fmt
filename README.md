@@ -21,3 +21,5 @@ from [`sciqnt/sq-constitution`](https://github.com/sciqnt/sq-constitution). Lice
 MIT; contributions are DCO sign-off, never a CLA.
 
 <!-- org-secret gate probe: confirming inherited principle-review runs here -->
+
+<!-- retrigger after caller perms fix -->
